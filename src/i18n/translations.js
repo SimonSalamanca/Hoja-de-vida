@@ -4,6 +4,7 @@ export const translations = {
       home: 'Inicio',
       about: 'Perfil',
       skills: 'Habilidades',
+      experience: 'Experiencia',
       projects: 'Proyectos',
       education: 'Educación',
       open: 'Abrir menú',
@@ -17,15 +18,20 @@ export const translations = {
     },
     about: {
       title: 'Perfil',
-      text: 'Ingeniero de Software en formación (7.º semestre) con experiencia en desarrollo de aplicaciones web y trabajo colaborativo bajo metodologías ágiles. Con conocimientos en Python, Java, C#, JavaScript, bases de datos SQL, desarrollo de APIs y control de versiones con GitHub. Orientado a la resolución de problemas, aprendizaje continuo y capacidad para trabajo individual como en equipo.',
+      text: 'Ingeniero de Software en formación (8.º semestre) con experiencia en desarrollo de aplicaciones web y trabajo colaborativo bajo metodologías ágiles. Con conocimientos en Python, Java, C#, JavaScript, bases de datos SQL, desarrollo de APIs y control de versiones con GitHub. Orientado a la resolución de problemas, aprendizaje continuo y capacidad para trabajo individual como en equipo.',
     },
     skills: {
       title: 'Habilidades',
       lead: 'Lenguajes y herramientas',
       soft: 'Habilidades blandas',
     },
+    experience: {
+      title: 'Experiencia',
+    },
     projects: {
       title: 'Proyectos',
+      explore: 'Ver accesos',
+      hide: 'Ocultar accesos',
     },
     education: {
       title: 'Educación',
@@ -51,6 +57,7 @@ export const translations = {
       home: 'Home',
       about: 'Profile',
       skills: 'Skills',
+      experience: 'Experience',
       projects: 'Projects',
       education: 'Education',
       open: 'Open menu',
@@ -64,15 +71,20 @@ export const translations = {
     },
     about: {
       title: 'Profile',
-      text: 'Software Engineering student (7th semester) with experience in web application development and collaborative work under agile methodologies. Knowledgeable in Python, Java, C#, JavaScript, SQL databases, API development and version control with GitHub. Problem-solving oriented, committed to continuous learning and able to work both individually and in teams.',
+      text: 'Software Engineering student (8th semester) with experience in web application development and collaborative work under agile methodologies. Knowledgeable in Python, Java, C#, JavaScript, SQL databases, API development and version control with GitHub. Problem-solving oriented, committed to continuous learning and able to work both individually and in teams.',
     },
     skills: {
       title: 'Skills',
       lead: 'Languages & tools',
       soft: 'Soft skills',
     },
+    experience: {
+      title: 'Experience',
+    },
     projects: {
       title: 'Projects',
+      explore: 'View access',
+      hide: 'Hide access',
     },
     education: {
       title: 'Education',

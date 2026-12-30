@@ -122,6 +122,7 @@
     const tech = DATA.technologies;
     const soft = DATA.softSkills[lang];
     const projects = DATA.projects[lang];
+    const jobs = DATA.experience[lang];
     const edu = DATA.education[lang];
     const certs = DATA.certificates;
     const role = C.hero.subtitle + " · " + C.hero.tagline;
@@ -152,6 +153,23 @@
       <section>
         <h2>${C.about.title}</h2>
         <p>${C.about.text}</p>
+      </section>
+
+      <section>
+        <h2>${C.experience.title}</h2>
+        ${jobs
+          .map(
+            (j) => `
+              <div class="item">
+                <div class="title-row">
+                  <span class="title">${j.role}</span>
+                  <span class="date">${j.duration}</span>
+                </div>
+                <div class="sub">${j.company}</div>
+                <ul>${joinList(j.highlights)}</ul>
+              </div>`
+          )
+          .join("")}
       </section>
 
       <section>
@@ -187,6 +205,7 @@
               <div class="item">
                 <div class="title">${p.title}</div>
                 <ul>${joinList(p.highlights)}</ul>
+                ${p.links && p.links.length ? `<div class="sub">${p.links.map((l) => l.label + ": " + prettyUrl(l.url)).join(" · ")}</div>` : ""}
               </div>`
           )
           .join("")}

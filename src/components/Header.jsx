@@ -3,7 +3,7 @@ import { useLanguage } from '../context/LanguageContext'
 import { useTheme } from '../context/ThemeContext'
 import { useScrollSpy } from '../hooks/useScrollSpy'
 
-const sections = ['home', 'about', 'skills', 'projects', 'education']
+const sections = ['home', 'about', 'skills', 'experience', 'projects', 'education']
 
 export default function Header() {
   const { t } = useLanguage()

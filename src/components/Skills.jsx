@@ -37,12 +37,14 @@ export default function Skills() {
                     style={{ flex: `0 0 ${itemWidth}` }}
                     className="group flex min-h-[7rem] min-w-0 flex-col items-center justify-center gap-2 rounded-2xl border border-ink-200/80 bg-white p-4 shadow-sm transition-all hover:-translate-y-1 hover:border-primary-300 hover:shadow-lg hover:shadow-primary-600/10 dark:border-ink-700 dark:bg-ink-900 dark:hover:border-primary-500/50"
                   >
-                    <img
-                      src={tech.icon}
-                      alt={tech.name}
-                      loading="lazy"
-                      className="h-9 max-w-full object-contain transition-transform group-hover:scale-110"
-                    />
+                    <span className="grid h-14 w-14 place-items-center rounded-full bg-white shadow-sm ring-1 ring-ink-200 transition-transform group-hover:scale-110 dark:ring-ink-600">
+                      <img
+                        src={tech.icon}
+                        alt={tech.name}
+                        loading="lazy"
+                        className="h-8 w-8 object-contain"
+                      />
+                    </span>
                     <span className="text-xs font-semibold text-ink-500 dark:text-ink-300">
                       {tech.name}
                     </span>

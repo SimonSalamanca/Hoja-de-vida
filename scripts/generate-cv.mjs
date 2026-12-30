@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { translations } from '../src/i18n/translations.js'
-import { profile, softSkills, technologies, projects, education } from '../src/data/resume.js'
+import { profile, softSkills, technologies, projects, experience, education } from '../src/data/resume.js'
 import { certificates } from '../src/data/certificates.js'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -26,9 +26,13 @@ const data = {
     es: softSkills.map((s) => s.get('es')),
     en: softSkills.map((s) => s.get('en')),
   },
+  experience: {
+    es: experience.map((e) => ({ role: e.getRole('es'), company: e.company, duration: e.getDuration('es'), highlights: e.getHighlights('es') })),
+    en: experience.map((e) => ({ role: e.getRole('en'), company: e.company, duration: e.getDuration('en'), highlights: e.getHighlights('en') })),
+  },
   projects: {
-    es: projects.map((p) => ({ title: p.getTitle('es'), highlights: p.getHighlights('es') })),
-    en: projects.map((p) => ({ title: p.getTitle('en'), highlights: p.getHighlights('en') })),
+    es: projects.map((p) => ({ title: p.getTitle('es'), highlights: p.getHighlights('es'), links: p.getLinks('es') })),
+    en: projects.map((p) => ({ title: p.getTitle('en'), highlights: p.getHighlights('en'), links: p.getLinks('en') })),
   },
   education: {
     es: { degree: education[0].getDegree('es'), school: education[0].school, status: education[0].getStatus('es') },

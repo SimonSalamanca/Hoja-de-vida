@@ -2,6 +2,7 @@ import { Contact } from '../models/Contact.js'
 import { Profile } from '../models/Profile.js'
 import { Technology } from '../models/Technology.js'
 import { Project } from '../models/Project.js'
+import { Experience } from '../models/Experience.js'
 import { EducationEntry } from '../models/EducationEntry.js'
 import { LocalizedText } from '../models/LocalizedText.js'
 import { baseUrl } from '../utils/baseUrl.js'
@@ -32,6 +33,7 @@ export const technologies = [
   new Technology({ name: 'C#', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg' }),
   new Technology({ name: 'JavaScript', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' }),
   new Technology({ name: 'React', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg' }),
+  new Technology({ name: 'HTML', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg' }),
   new Technology({ name: 'CSS', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg' }),
   new Technology({ name: 'MySQL', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg' }),
   new Technology({ name: 'PostgreSQL', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg' }),
@@ -42,17 +44,36 @@ export const technologies = [
   new Technology({ name: 'Power BI', icon: 'https://cdn.jsdelivr.net/npm/simple-icons@9.21.0/icons/powerbi.svg' }),
 ]
 
+export const experience = [
+  new Experience({
+    role: { es: 'Analista de ambientes', en: 'Environments Analyst' },
+    company: 'Politécnico Grancolombiano',
+    duration: { es: '4 meses', en: '4 months' },
+    highlights: [
+      { es: 'Montaje de aulas master en la plataforma virtual', en: 'Building master classrooms on the virtual learning platform' },
+      { es: 'Corrección de aulas master para garantizar su calidad y funcionamiento', en: 'Fixing master classrooms to ensure quality and proper operation' },
+      { es: 'Actualización de aulas master con nuevos contenidos y ajustes', en: 'Updating master classrooms with new content and adjustments' },
+    ],
+  }),
+]
+
 export const projects = [
   new Project({
-    id: 'ludex',
-    title: { es: 'Proyecto Ludex — Plataforma E-commerce', en: 'Ludex Project — E-commerce Platform' },
-    url: 'https://github.com/Cristianmoreno25/Ludex',
+    id: 'farmahub',
+    title: { es: 'FarmaHub — Gestión de franquicia de farmacias', en: 'FarmaHub — Pharmacy franchise management' },
+    note: {
+      es: 'Elige a qué farmacia de la red quieres entrar. Ambas sedes tienen cuentas de prueba para ingresar con los distintos usuarios (roles) de la plataforma y explorar cada vista.',
+      en: 'Choose which pharmacy of the network to enter. Both branches have test accounts so you can sign in as the different users (roles) of the platform and explore each view.',
+    },
+    links: [
+      { label: { es: 'Entrar a Farmacia Centro', en: 'Enter Centro pharmacy' }, url: 'https://farmahub-centro.onrender.com/' },
+      { label: { es: 'Entrar a Farmacia Norte', en: 'Enter Norte pharmacy' }, url: 'https://farmahub-norte.onrender.com/' },
+    ],
     highlights: [
-      { es: 'Desarrollo colaborativo de una plataforma web', en: 'Collaborative development of a web platform' },
-      { es: 'Trabajo bajo metodología Scrum', en: 'Work under Scrum methodology' },
-      { es: 'Uso de GitHub para control de versiones', en: 'GitHub for version control' },
-      { es: 'Aplicación de buenas prácticas de desarrollo', en: 'Application of development best practices' },
-      { es: 'Diseño de páginas web', en: 'Web page design' },
+      { es: 'Sistema distribuido y transaccional para administrar una red de farmacias con sedes Centro y Norte', en: 'Distributed, transactional system to manage a pharmacy network with Centro and Norte branches' },
+      { es: 'Inventario por tienda, alertas de stock y caducidad, y pedidos a proveedores', en: 'Per-store inventory, stock and expiry alerts, and supplier orders' },
+      { es: 'Ventas con facturación, recetas médicas y control de caja', en: 'Sales with invoicing, medical prescriptions and cash register control' },
+      { es: 'Consulta consolidada de la red y reportes comparativos entre tiendas', en: 'Consolidated network view and comparative reports across stores' },
     ],
   }),
   new Project({
@@ -83,6 +104,6 @@ export const education = [
   new EducationEntry({
     degree: { es: 'Ingeniería de Software', en: 'Software Engineering' },
     school: 'Universidad Manuela Beltrán',
-    status: { es: '7.º semestre — en curso', en: '7th semester — in progress' },
+    status: { es: '8.º semestre — en curso', en: '8th semester — in progress' },
   }),
 ]
